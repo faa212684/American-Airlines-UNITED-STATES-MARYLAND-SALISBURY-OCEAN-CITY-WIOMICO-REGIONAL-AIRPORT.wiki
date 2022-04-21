@@ -1,1 +1,1 @@
-###, ###, ### ### ### ### ### ### ### ### ### ### ### [###] GOING TO HONG KONG OR BEJING?
+CORRECTION:###, ###, ### ### ### ### ### ### ### ### ### ### ### [###] GOING TO HONG KONG OR BEJING?
